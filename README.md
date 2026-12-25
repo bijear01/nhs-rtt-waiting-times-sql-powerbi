@@ -32,10 +32,11 @@ Preventing Double-Counting (NHS Data Hygiene)
 📈 Power BI Dashboard Preview
 
 
-Page 1: National & Regional RTT Overview
+### Page 1: National & Regional RTT Overview
+![National RTT Overview](national%20and%20regional%20RTT%20Overview.png)
 
-
-Page 2: London NHS Trusts Benchmarking
+### Page 2: London NHS Trusts Benchmarking
+![London NHS Trusts Benchmarking](London%20NHS%20Trust%20benchmarking.png)
 
 
 📂 Repository Structure
