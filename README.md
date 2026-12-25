@@ -1,7 +1,3 @@
-# nhs-rtt-waiting-times-sql-powerbi
-End-to-end NHS England Referral to Treatment (RTT) waiting list and London hospital performance analysis using SQL Server (T-SQL) and Power BI.
-
-
 NHS Elective Waiting Times (RTT) & Hospital Performance Analysis (SQL Server & Power BI)
 
 
@@ -41,7 +37,7 @@ Preventing Double-Counting (NHS Data Hygiene)
 
 📂 Repository Structure
 
-1. 01_nhs_eda_and_setup.sql — Data audit, date boundary verification, DTA and 999 summary checks.
-2. 02_nhs_star_schema.sql — Creation of dim_providers, dim_treatments, and fact_rtt_waitlists with Primary/Foreign Keys and ROW_NUMBER() deduplication.
-3. 03_nhs_performance_analysis.sql — 5 operational SQL queries covering multi-year trends, Trust compliance rankings, specialty bottlenecks, London ICB comparisons, and DTA surgical pressure.
+1. Step1_nhs_eda_and_setup.sql — Data audit, date boundary verification, DTA and 999 summary checks.
+2. Step2_nhs_star_schema.sql — Creation of dim_providers, dim_treatments, and fact_rtt_waitlists with Primary/Foreign Keys and ROW_NUMBER() deduplication.
+3. Step3_nhs_performance_analysis.sql — 5 operational SQL queries covering multi-year trends, Trust compliance rankings, specialty bottlenecks, London ICB comparisons, and DTA surgical pressure.
 4. nhs_rtt_performance_dashboard.pbix — Interactive 2-page Power BI report with custom CALCULATE / DIVIDE DAX measures.
